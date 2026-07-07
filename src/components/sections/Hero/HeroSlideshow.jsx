@@ -6,9 +6,10 @@ import img2 from "../../../assets/heroYardPic.jpg";
 import img3 from "../../../assets/philippenes1.jpeg";
 import img4 from "../../../assets/philippenes2.jpg";
 import img5 from "../../../assets/philippenes3.jpg";
+import img6 from "../../../assets/ArielWorking.jpeg";
 
 export default function HeroSlideshow() {
-  const images = [img1, img2, img3, img4, img5];
+  const images = [img1, img2, img3, img4, img5, img6];
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
@@ -32,7 +33,7 @@ export default function HeroSlideshow() {
           <img
             key={image}
             src={image}
-            alt="A slideshow of pictures of Karla and her staff"
+            alt="A slideshow of pictures featuring Karla and her staff"
             className={`${styles.image} ${isActive ? styles.active : ""}`}
           />
         );
