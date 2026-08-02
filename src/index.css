@@ -34,8 +34,7 @@
   --radius-md: 0.75rem;
   --radius-lg: 1.5rem;
 
-  /* Transitions */
-  --transition: all 0.3s ease;
+  
 }
 
 /* 4. Global body defaults */
@@ -51,6 +50,10 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-user-select: none; /* Safari/Chrome */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE10+/Edge */
+  user-select: none; /* Standard */
 }
 
 /* 5. Better focus outlines for accessibility (medical site = important) */

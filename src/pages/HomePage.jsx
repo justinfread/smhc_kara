@@ -9,7 +9,7 @@ import BackToTop from "../components/ui/BackToTop/BackToTop"
 export default function HomePage() {
   return (
     <>
-      {/* <Banner /> */}
+      <Banner /> 
       <Hero />
       <About />
       <Services />

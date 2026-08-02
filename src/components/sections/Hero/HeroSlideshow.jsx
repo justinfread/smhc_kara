@@ -1,15 +1,16 @@
 import { useEffect, useState } from "react";
 import styles from "./HeroSlideshow.module.css";
 
-import img1 from "../../../assets/heroChurchPic.jpg";
+import img1 from "../../../assets/heroChurchPic.jpg"
 import img2 from "../../../assets/heroYardPic.jpg";
 import img3 from "../../../assets/philippenes1.jpeg";
 import img4 from "../../../assets/philippenes2.jpg";
 import img5 from "../../../assets/philippenes3.jpg";
 import img6 from "../../../assets/ArielWorking.jpeg";
+import img7 from "../../../assets/Meranda.JPG";
 
 export default function HeroSlideshow() {
-  const images = [img1, img2, img3, img4, img5, img6];
+  const images = [img1, img2, img3, img4, img5, img6, img7];
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
